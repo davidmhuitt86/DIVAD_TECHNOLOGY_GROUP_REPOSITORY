@@ -1,0 +1,3 @@
+# 05_HARDWARE
+
+Purpose of 05_HARDWARE.

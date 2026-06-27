@@ -1,0 +1,3 @@
+# Legal
+
+Contents for Legal.

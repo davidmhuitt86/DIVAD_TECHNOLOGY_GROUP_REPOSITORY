@@ -1,0 +1,3 @@
+# Scratchpad
+
+Contents for Scratchpad.

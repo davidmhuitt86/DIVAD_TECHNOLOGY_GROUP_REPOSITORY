@@ -1,0 +1,3 @@
+# 06_KNOWLEDGE
+
+Purpose of 06_KNOWLEDGE.
